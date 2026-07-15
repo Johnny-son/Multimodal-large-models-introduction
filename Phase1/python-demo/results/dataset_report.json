@@ -1,0 +1,453 @@
+{
+  "summary": {
+    "annotated_images": 60,
+    "readable_images": 60,
+    "problem_count": 0,
+    "label_counts": {
+      "landscape": 20,
+      "portrait": 20,
+      "square": 20
+    },
+    "width": {
+      "min": 240.0,
+      "max": 320.0,
+      "mean": 272.0,
+      "median": 256.0
+    },
+    "height": {
+      "min": 240.0,
+      "max": 320.0,
+      "mean": 272.0,
+      "median": 256.0
+    },
+    "aspect_ratio": {
+      "min": 0.75,
+      "max": 1.333,
+      "mean": 1.028,
+      "median": 1.0
+    }
+  },
+  "problems": [],
+  "images": [
+    {
+      "filename": "landscape_01.jpg",
+      "label": "landscape",
+      "width": 320,
+      "height": 240,
+      "aspect_ratio": 1.3333333333333333
+    },
+    {
+      "filename": "landscape_02.jpg",
+      "label": "landscape",
+      "width": 320,
+      "height": 240,
+      "aspect_ratio": 1.3333333333333333
+    },
+    {
+      "filename": "landscape_03.jpg",
+      "label": "landscape",
+      "width": 320,
+      "height": 240,
+      "aspect_ratio": 1.3333333333333333
+    },
+    {
+      "filename": "landscape_04.jpg",
+      "label": "landscape",
+      "width": 320,
+      "height": 240,
+      "aspect_ratio": 1.3333333333333333
+    },
+    {
+      "filename": "landscape_05.jpg",
+      "label": "landscape",
+      "width": 320,
+      "height": 240,
+      "aspect_ratio": 1.3333333333333333
+    },
+    {
+      "filename": "landscape_06.jpg",
+      "label": "landscape",
+      "width": 320,
+      "height": 240,
+      "aspect_ratio": 1.3333333333333333
+    },
+    {
+      "filename": "landscape_07.jpg",
+      "label": "landscape",
+      "width": 320,
+      "height": 240,
+      "aspect_ratio": 1.3333333333333333
+    },
+    {
+      "filename": "landscape_08.jpg",
+      "label": "landscape",
+      "width": 320,
+      "height": 240,
+      "aspect_ratio": 1.3333333333333333
+    },
+    {
+      "filename": "landscape_09.jpg",
+      "label": "landscape",
+      "width": 320,
+      "height": 240,
+      "aspect_ratio": 1.3333333333333333
+    },
+    {
+      "filename": "landscape_10.jpg",
+      "label": "landscape",
+      "width": 320,
+      "height": 240,
+      "aspect_ratio": 1.3333333333333333
+    },
+    {
+      "filename": "landscape_11.jpg",
+      "label": "landscape",
+      "width": 320,
+      "height": 240,
+      "aspect_ratio": 1.3333333333333333
+    },
+    {
+      "filename": "landscape_12.jpg",
+      "label": "landscape",
+      "width": 320,
+      "height": 240,
+      "aspect_ratio": 1.3333333333333333
+    },
+    {
+      "filename": "landscape_13.jpg",
+      "label": "landscape",
+      "width": 320,
+      "height": 240,
+      "aspect_ratio": 1.3333333333333333
+    },
+    {
+      "filename": "landscape_14.jpg",
+      "label": "landscape",
+      "width": 320,
+      "height": 240,
+      "aspect_ratio": 1.3333333333333333
+    },
+    {
+      "filename": "landscape_15.jpg",
+      "label": "landscape",
+      "width": 320,
+      "height": 240,
+      "aspect_ratio": 1.3333333333333333
+    },
+    {
+      "filename": "landscape_16.jpg",
+      "label": "landscape",
+      "width": 320,
+      "height": 240,
+      "aspect_ratio": 1.3333333333333333
+    },
+    {
+      "filename": "landscape_17.jpg",
+      "label": "landscape",
+      "width": 320,
+      "height": 240,
+      "aspect_ratio": 1.3333333333333333
+    },
+    {
+      "filename": "landscape_18.jpg",
+      "label": "landscape",
+      "width": 320,
+      "height": 240,
+      "aspect_ratio": 1.3333333333333333
+    },
+    {
+      "filename": "landscape_19.jpg",
+      "label": "landscape",
+      "width": 320,
+      "height": 240,
+      "aspect_ratio": 1.3333333333333333
+    },
+    {
+      "filename": "landscape_20.jpg",
+      "label": "landscape",
+      "width": 320,
+      "height": 240,
+      "aspect_ratio": 1.3333333333333333
+    },
+    {
+      "filename": "square_01.jpg",
+      "label": "square",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": 1.0
+    },
+    {
+      "filename": "square_02.jpg",
+      "label": "square",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": 1.0
+    },
+    {
+      "filename": "square_03.jpg",
+      "label": "square",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": 1.0
+    },
+    {
+      "filename": "square_04.jpg",
+      "label": "square",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": 1.0
+    },
+    {
+      "filename": "square_05.jpg",
+      "label": "square",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": 1.0
+    },
+    {
+      "filename": "square_06.jpg",
+      "label": "square",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": 1.0
+    },
+    {
+      "filename": "square_07.jpg",
+      "label": "square",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": 1.0
+    },
+    {
+      "filename": "square_08.jpg",
+      "label": "square",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": 1.0
+    },
+    {
+      "filename": "square_09.jpg",
+      "label": "square",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": 1.0
+    },
+    {
+      "filename": "square_10.jpg",
+      "label": "square",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": 1.0
+    },
+    {
+      "filename": "square_11.jpg",
+      "label": "square",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": 1.0
+    },
+    {
+      "filename": "square_12.jpg",
+      "label": "square",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": 1.0
+    },
+    {
+      "filename": "square_13.jpg",
+      "label": "square",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": 1.0
+    },
+    {
+      "filename": "square_14.jpg",
+      "label": "square",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": 1.0
+    },
+    {
+      "filename": "square_15.jpg",
+      "label": "square",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": 1.0
+    },
+    {
+      "filename": "square_16.jpg",
+      "label": "square",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": 1.0
+    },
+    {
+      "filename": "square_17.jpg",
+      "label": "square",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": 1.0
+    },
+    {
+      "filename": "square_18.jpg",
+      "label": "square",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": 1.0
+    },
+    {
+      "filename": "square_19.jpg",
+      "label": "square",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": 1.0
+    },
+    {
+      "filename": "square_20.jpg",
+      "label": "square",
+      "width": 256,
+      "height": 256,
+      "aspect_ratio": 1.0
+    },
+    {
+      "filename": "portrait_01.jpg",
+      "label": "portrait",
+      "width": 240,
+      "height": 320,
+      "aspect_ratio": 0.75
+    },
+    {
+      "filename": "portrait_02.jpg",
+      "label": "portrait",
+      "width": 240,
+      "height": 320,
+      "aspect_ratio": 0.75
+    },
+    {
+      "filename": "portrait_03.jpg",
+      "label": "portrait",
+      "width": 240,
+      "height": 320,
+      "aspect_ratio": 0.75
+    },
+    {
+      "filename": "portrait_04.jpg",
+      "label": "portrait",
+      "width": 240,
+      "height": 320,
+      "aspect_ratio": 0.75
+    },
+    {
+      "filename": "portrait_05.jpg",
+      "label": "portrait",
+      "width": 240,
+      "height": 320,
+      "aspect_ratio": 0.75
+    },
+    {
+      "filename": "portrait_06.jpg",
+      "label": "portrait",
+      "width": 240,
+      "height": 320,
+      "aspect_ratio": 0.75
+    },
+    {
+      "filename": "portrait_07.jpg",
+      "label": "portrait",
+      "width": 240,
+      "height": 320,
+      "aspect_ratio": 0.75
+    },
+    {
+      "filename": "portrait_08.jpg",
+      "label": "portrait",
+      "width": 240,
+      "height": 320,
+      "aspect_ratio": 0.75
+    },
+    {
+      "filename": "portrait_09.jpg",
+      "label": "portrait",
+      "width": 240,
+      "height": 320,
+      "aspect_ratio": 0.75
+    },
+    {
+      "filename": "portrait_10.jpg",
+      "label": "portrait",
+      "width": 240,
+      "height": 320,
+      "aspect_ratio": 0.75
+    },
+    {
+      "filename": "portrait_11.jpg",
+      "label": "portrait",
+      "width": 240,
+      "height": 320,
+      "aspect_ratio": 0.75
+    },
+    {
+      "filename": "portrait_12.jpg",
+      "label": "portrait",
+      "width": 240,
+      "height": 320,
+      "aspect_ratio": 0.75
+    },
+    {
+      "filename": "portrait_13.jpg",
+      "label": "portrait",
+      "width": 240,
+      "height": 320,
+      "aspect_ratio": 0.75
+    },
+    {
+      "filename": "portrait_14.jpg",
+      "label": "portrait",
+      "width": 240,
+      "height": 320,
+      "aspect_ratio": 0.75
+    },
+    {
+      "filename": "portrait_15.jpg",
+      "label": "portrait",
+      "width": 240,
+      "height": 320,
+      "aspect_ratio": 0.75
+    },
+    {
+      "filename": "portrait_16.jpg",
+      "label": "portrait",
+      "width": 240,
+      "height": 320,
+      "aspect_ratio": 0.75
+    },
+    {
+      "filename": "portrait_17.jpg",
+      "label": "portrait",
+      "width": 240,
+      "height": 320,
+      "aspect_ratio": 0.75
+    },
+    {
+      "filename": "portrait_18.jpg",
+      "label": "portrait",
+      "width": 240,
+      "height": 320,
+      "aspect_ratio": 0.75
+    },
+    {
+      "filename": "portrait_19.jpg",
+      "label": "portrait",
+      "width": 240,
+      "height": 320,
+      "aspect_ratio": 0.75
+    },
+    {
+      "filename": "portrait_20.jpg",
+      "label": "portrait",
+      "width": 240,
+      "height": 320,
+      "aspect_ratio": 0.75
+    }
+  ]
+}

@@ -1,2 +1,3 @@
-# Multimodal-large-models-introduction
-Learning multimodal large models，saving notes
+# Introduction to Multimodal Large Models
+
+Notes on Multimodal Large Models
